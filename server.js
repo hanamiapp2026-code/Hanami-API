@@ -125,6 +125,6 @@ app.get(
 
 app.listen(PORT, '0.0.0.0', () => {
   console.log(
-    `Servidor HANAMI ejecutándose en http://localhost:${PORT}`,
+    `Servidor HANAMI ejecutándose en el puerto {PORT}`,
   );
 });
