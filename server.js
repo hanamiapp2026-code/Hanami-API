@@ -44,6 +44,7 @@ const googleAuthRoutes = require(
 const app = express();
 const PORT =
   Number(process.env.PORT) || 3000;
+  const HOST = '0.0.0.0';
 
 // Permite recibir datos JSON.
 app.use(express.json());
@@ -123,8 +124,12 @@ app.get(
   },
 );
 
-app.listen(PORT, '0.0.0.0', () => {
-  console.log(
-    `Servidor HANAMI ejecutándose en el puerto {PORT}`,
-  );
-});
+app.listen(
+  PORT,
+  HOST,
+  () => {
+    console.log(
+      `Servidor HANAMI ejecutándose en ${HOST}:${PORT}`,
+    );
+  },
+);
